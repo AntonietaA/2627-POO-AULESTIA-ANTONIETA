@@ -1,7 +1,7 @@
-# =====================================================
+
 # Programación Tradicional
 # Sistema básico de registro de mascotas
-# =====================================================
+
 
 from datetime import date
 
@@ -49,9 +49,7 @@ def mostrar_mascota(nombre, especie, fecha_nacimiento, edad):
     print(f"Edad               : {edad} años")
 
 
-# =====================================================
 # Programa principal
-# =====================================================
 
 if __name__ == "__main__":
     datos_mascota = registrar_mascota()

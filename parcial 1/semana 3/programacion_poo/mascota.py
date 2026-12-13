@@ -1,7 +1,5 @@
-# =====================================================
-# Clase Mascota
-# =====================================================
 
+# Clase Mascota
 from datetime import date
 
 
@@ -39,6 +37,6 @@ class Mascota:
             "perro": "¡Guau!",
             "gato": "¡Miau!",
             "ave": "¡Pío!",
-            "conejo": "¡Haciendo sonidos suaves!",
+            "cuy": "¡Cui!",
         }
         return sonidos.get(self.especie.lower(), "¡Esta mascota hace un sonido propio!")
